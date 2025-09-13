@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Customs Document AI Extractor",
+  "description": "An intelligent web application that uses AI to scan and extract structured data from PDF customs declarations. Users can upload multiple import/export documents, and the app automatically parses them into clean, table-like formats.",
+  "requestFramePermissions": []
+}
